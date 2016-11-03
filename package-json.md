@@ -1,4 +1,3 @@
-
 package.json
 
 Specifics of npm's package.json handling
